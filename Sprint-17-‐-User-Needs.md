@@ -40,3 +40,43 @@ Het thema voor mijn view transition is: Glitzy digital dreamscape view transitio
 <img width="630" alt="Screenshot 2024-12-10 at 12 12 05" src="https://github.com/user-attachments/assets/5cb5e2fe-14f9-4007-a28b-d01dfbfbf6b9">
 
 
+### Uitproberen op de website van de opdrachtgever
+
+Na het aanmaken van mijn branch ben ik aan de slag gegaan met ```view-transitions```. 
+De opdracht is om eerst de animatie te schetsen, maar ik wil eerst even een simpele ```view-transitions``` maken tussen de pagina's en op de image van de contouring overview. 
+Als me dit lukt, ga ik verschillende schetsen maken van een animatie dat te maken heeft met mijn thema.
+
+Ik ben deze super handige video tegengekomen die me heel erg heeft geholpen met het begrijpen van ```view-transitions``` in Sveltekit: https://www.youtube.com/watch?v=q_2irZO4SS8
+Deze heb ik ook even gedeeld met mijn groepje en wat andere mensen.
+
+### view-Transition tussen pagina's
+
+1. Bij een navigatie-actie: ```onNavigate``` wordt aangeroepen en geeft een navigation object door.
+2. Controle op ondersteuning: Als de browser geen View Transitions API ondersteunt, stopt de code met uitvoeren.
+3. Start View Transition: De ```document.startViewTransition``` wordt aangeroepen om een transitie te starten.
+4. Gebruik van een belofte: Binnen de transitie wordt een belofte gebruikt om te wachten tot de animatie en navigatie compleet zijn.
+5. Navigatie voltooien: ```De navigation.complete``` zorgt ervoor dat je wacht totdat de nieuwe pagina volledig is geladen.
+6. Eindig de transitie: Wanneer alles klaar is, wordt de transitie beëindigd en de navigatie afgerond.
+
+```javascript
+<script>
+  import { page } from '$app/stores';
+  import { onNavigate } from '$app/navigation';
+
+    onNavigate((navigation) => {
+      // Fallback voor niet ondersteunde browsers
+      if (!document.startViewTransition) return
+
+      return new Promise((resolve) => {
+        document.startViewTransition(async () => {
+          resolve ()
+          await navigation.complete
+        })
+      })
+    })
+</script>
+```
+
+
+
+
