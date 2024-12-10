@@ -77,6 +77,37 @@ Deze heb ik ook even gedeeld met mijn groepje en wat andere mensen.
 </script>
 ```
 
+### View-Transition van controuring overview pagina naar contouring pagina.
+
+Ik wil dat wanneer de gebruiker een contouring aanklikt op de overview er een ```view-transition``` op het plaatje zit voor een soepel effect.
+
+<img width="500" alt="Screenshot 2024-12-10 at 14 55 53" src="https://github.com/user-attachments/assets/1855d352-a2fe-4bd2-9ca0-7a60959cec9f">
+<img width="500" alt="Screenshot 2024-12-10 at 14 56 03" src="https://github.com/user-attachments/assets/cacae727-e04a-4b4f-9bb0-70993f5ea033">
+
+Stap 1,  een variable naam geven aan de image met ```style:``` en maak duidelijk aan de API dat je deze gaat koppelen door ```image-``` ervoor te zetten: 
+
+```html 
+<img src="https://fdnd-agency.directus.app/assets/{image_scan.id}?width=384&fit=cover&format=avif" alt="{title}" width="384px" height="384px" style:--contouring="image-{image_scan.id}" />
+```
+
+Stap 2, de variable naam gebruiken in CSS: 
+
+```CSS
+  img {
+    height: 16rem;
+    width: 100%;
+    border-radius: var(--border-radius-md);
+    view-transition-name: var(--contouring);
+  }
+```
+
+Stap 3, op de detailpagina dezelfde variabele naam geven aan de image. Deze ziet er iets anders uit door de data, maar het moet op hetzelfde uitkomen.
+```html
+<img src="https://fdnd-agency.directus.app/assets/{data.contouring.image_scan}" alt="CT-Scans" width="384" height="384" style:--contouring="image-{data.contouring.image_scan}" />
+```
+
+Stap 4, net als bij stap 2 geef je de naam door in de css. Nu werkt het.
+
 
 
 
