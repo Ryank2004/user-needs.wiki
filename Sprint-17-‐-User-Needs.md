@@ -108,7 +108,7 @@ Stap 3, op de detailpagina dezelfde variabele naam geven aan de image. Deze ziet
 <img src="https://fdnd-agency.directus.app/assets/{data.contouring.image_scan}" alt="CT-Scans" width="384" height="384" style:--contouring="image-{data.contouring.image_scan}" />
 ```
 
-Stap 4, net als bij stap 2 geef je de naam door in de css. Nu werkt het.
+Stap 4, net als bij stap 2 geef je de naam door in de css. Nu werkt het. Er is alleen één issue. De contourings animeren ook als je nu van de overview pagina naar de home pagina gaat. Ik moet de transition nog scopen.
 
 
 
