@@ -11,3 +11,31 @@ Collage:
 
 <img width="380" alt="Screenshot 2024-12-02 at 14 59 53" src="https://github.com/user-attachments/assets/16123017-0cb6-4b89-9bee-6d15b1458d63">
 
+
+## Week 2
+
+We beginnen de week met een klein code voorbeeld in [codepen](https://codepen.io/krijnhoetmer/pen/GgKqRJx). Hier heeft Krijn een uitleg gegeven over hoe je een view transition kan toevoegen. De basis is vrij simpel.
+```Javascript
+b.addEventListener('click', function() { document.startViewTransition(toggleActiveState);
+});
+
+function toggleActiveState() {
+  d.classList.toggle('active')
+}
+```
+Dit is hoe een functie er uit komt te zien. Het enige wat je moet toevoegen is document.startViewTransition().
+Het is netter om nog een if else statement te gebruiken voor browsers die het niet ondersteunen.
+Naast deze functie moet je een at-rule toevoegen. Die ziet er zo uit:
+```css
+@view-transition {
+  navigating: auto;
+}
+```
+Hiermee krijg je de standaard view transition. Dat is eigenlijk een screenshot van de eerste view en een screenshot van de tweede view waarbij de eerste de opacity van 1 naar 0 gaat en voor de tweede andersom. Dit geeft en mooi overgang effect.
+In het voorbeeld zit een vierkant dat als tweede state wat aanpassingen heeft zoals positie en kleur. Als je deze div een ```view-transition-name``` geeft krijgt deze ook ze eigen animatie. Deze word dan automatisch berekend. 
+
+### ConceptRoulette
+
+Het thema voor mijn view transition is: Glitzy digital dreamscape view transition.
+
+
