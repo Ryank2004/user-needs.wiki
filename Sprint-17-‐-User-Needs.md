@@ -84,7 +84,7 @@ Ik wil dat wanneer de gebruiker een contouring aanklikt op de overview er een ``
 <img width="500" alt="Screenshot 2024-12-10 at 14 55 53" src="https://github.com/user-attachments/assets/1855d352-a2fe-4bd2-9ca0-7a60959cec9f">
 <img width="500" alt="Screenshot 2024-12-10 at 14 56 03" src="https://github.com/user-attachments/assets/cacae727-e04a-4b4f-9bb0-70993f5ea033">
 <br>
-
+<br>
 
 Stap 1,  een variable naam geven aan de image met ```style:``` en maak duidelijk aan de API dat je deze gaat koppelen door ```image-``` ervoor te zetten: 
 
