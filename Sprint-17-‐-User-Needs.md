@@ -11,7 +11,6 @@ Collage:
 
 <img width="380" alt="Screenshot 2024-12-02 at 14 59 53" src="https://github.com/user-attachments/assets/16123017-0cb6-4b89-9bee-6d15b1458d63">
 
-
 ## Week 2
 
 We beginnen de week met een klein code voorbeeld in [codepen](https://codepen.io/krijnhoetmer/pen/GgKqRJx). Hier heeft Krijn een uitleg gegeven over hoe je een view transition kan toevoegen. De basis is vrij simpel.
@@ -37,5 +36,7 @@ In het voorbeeld zit een vierkant dat als tweede state wat aanpassingen heeft zo
 ### ConceptRoulette
 
 Het thema voor mijn view transition is: Glitzy digital dreamscape view transition.
+
+<img width="630" alt="Screenshot 2024-12-10 at 12 12 05" src="https://github.com/user-attachments/assets/5cb5e2fe-14f9-4007-a28b-d01dfbfbf6b9">
 
 
